@@ -1,6 +1,6 @@
 On this page we show how we harnessed the Mi-Hy technology to take voltage readings of natural soil microbes over the course of a few days.
 
-## Video of the setup:
+## The Setup
 
 [![Watch the video](https://img.youtube.com/vi/GtRxBHtJQXw/hqdefault.jpg)](https://youtu.be/GtRxBHtJQXw)
 

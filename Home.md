@@ -1,1 +1,1 @@
-Hi we are Louie and David and welcome to our Mudtronics wiki!
+Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://www.mi-hy.eu/mudtronics/) competition hosted by Mi-Hy.

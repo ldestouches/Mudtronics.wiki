@@ -1,17 +1,16 @@
 Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://www.mi-hy.eu/mudtronics/) competition hosted by Mi-Hy.
 
-# Microbial Installation
+## Video of the setup:
 
-### Video of the setup:
-[https://www.youtube.com/watch?v=GtRxBHtJQXw](https://www.youtube.com/watch?v=GtRxBHtJQXw)
+[![Watch the video](https://img.youtube.com/vi/GtRxBHtJQXw/hqdefault.jpg)](https://youtu.be/GtRxBHtJQXw)
 
-### Photos
+## Photos
 
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/solid_soil_culture.jpeg" height="300">
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/planted_electrodes.jpeg" height="300">
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/lab.jpeg" height="300">
 
-### Protocol
+## Protocol
 1. Soil is collected from the garden. 
 2. Portion of the soil is autoclaved for sterilization.
 3. Broth media and broth media with agar prepared in jars and autoclaved.
@@ -26,7 +25,7 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 12. The electrodes are plugged into a Raspberry Pi that runs a python program that reads the voltage every 5 minutes and stores these values locally.
 13. After 3 days, a second overnight culture is inoculated into the soil.
 
-### Results
+## Results
 
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/soil_plot.png" width="700">
 

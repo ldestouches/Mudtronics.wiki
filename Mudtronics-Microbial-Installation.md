@@ -1,4 +1,4 @@
-Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://www.mi-hy.eu/mudtronics/) competition hosted by Mi-Hy.
+On this page we show how we harnessed the Mi-Hy technology to take voltage readings of natural soil microbes over the course of two weeks.
 
 ## Video of the setup:
 

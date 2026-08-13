@@ -7,6 +7,7 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 
 ### Protocol
 
+The electrodes are plugged into a Raspberry Pi that runs a simple python program where it reads the voltage between the electrodes every 5 minutes and stores the values.
 
 ### Photos
 
@@ -14,6 +15,9 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/planted_electrodes.jpeg" height="300">
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/lab.jpeg" height="300">
 
+### Protocol
+1. Soil is collected
+The electrodes are plugged into a Raspberry Pi that runs a simple python program where it reads the voltage between the electrodes every 5 minutes and stores the values.
 
 ### Results
 

@@ -9,6 +9,7 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 ### Photos
 
 ![alt](https://github.com/ldestouches/Mudtronics/blob/main/solid_soil_culture.jpeg)
+![alt](https://github.com/ldestouches/Mudtronics/blob/main/planted_electrodes.jpeg)
 
 
 

@@ -9,15 +9,9 @@ But a starting point is a wonderful thing + the everpresent narrative of contami
 Contamination or interference, interference with an intended study brought on by contamination... the two sort of live together - an intention and an interaction. An interaction differing from the intention.
 
 So then in the environment of live sound engineering- after a sound check, when all the equipment has been setup and agreed upon... 
-<img width="800" height="800" alt="14" src="https://github.com/user-attachments/assets/fe67776a-5a22-4940-b990-607a07583a95" />
-<img width="800" height="800" alt="12" src="https://github.com/user-attachments/assets/ad64347a-dd5e-406b-9aff-33ac4bd374cf" />
-<img width="800" height="800" alt="10" src="https://github.com/user-attachments/assets/82491e79-a3e3-43dd-b83f-6600db263091" />
-<img width="800" height="800" alt="9" src="https://github.com/user-attachments/assets/3efa7285-8c59-47b0-89e4-022f69423ca4" />
-<img width="800" height="800" alt="7" src="https://github.com/user-attachments/assets/e9bf142a-8967-4000-aebb-1163d2a444b4" />
-<img width="800" height="800" alt="6" src="https://github.com/user-attachments/assets/c30a8b54-67ac-45a6-b358-c6afb6c52968" />
-<img width="800" height="800" alt="5" src="https://github.com/user-attachments/assets/fdcc0254-e3b7-4728-94ce-ef6d9c34749a" />
-<img width="800" height="800" alt="4" src="https://github.com/user-attachments/assets/2576372e-502b-4635-8711-7d63a32b58e5" />
 
+BRINGS FORTH... slowly emerging from the mud "contaminated-interference-EQ"
+the contaminated interference equaliser (ciEQ, pronounced "si~ck")
 
 ![alt](url)
 />

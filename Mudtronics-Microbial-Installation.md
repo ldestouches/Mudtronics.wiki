@@ -11,20 +11,20 @@ On this page we show how we harnessed the Mi-Hy technology to take voltage readi
 <img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/lab.jpeg" height="300">
 
 ## Protocol
-1. Soil is collected from the garden. 
-2. Portion of the soil is autoclaved for sterilization.
-3. Broth media and broth media with agar prepared in jars and autoclaved.
-4. Plates poured and allowed to set before inoculation with sprinkles of soil.
-5. LB liquid media inoculated with soil.
-6. Plates and liquid cultures placed in incubator at 37 degrees celsius for 12 hours.
-7. Cut strips of thin carbon felt mesh, thread with wire and wrap around ceramic pot. This will be the positive anode.
-8. Thick carbon felt tightly wrapped inside ceramic pot and thread with wire. This will be the negative cathode.
-9. Electrodes are dipped in autoclaved 1% agar to increase microbial attachement.
-10. Electrodes are planted in autoclaved soil. Soil is pressed down to minimise oxygen flow.
-11. Overnight liquid cultures are pipetted in the soil around the electrode.
-12. In one condition, wires were planted directly into autoclaved soil to act as a control.
-13. The electrodes are plugged into a Raspberry Pi that runs a python program that reads the voltage every 5 minutes and stores these values locally. Code can be found here: [voltagesToLocalFile.py](https://github.com/ldestouches/Mudtronics/blob/main/voltagesToLocalFile.py)
-14. After 3 days, a second overnight culture is inoculated into the soil.
+1. Soil was collected from the garden. 
+2. Portion of the soil was autoclaved for sterilization.
+3. Broth media and broth media with agar were prepared in bottles and autoclaved.
+4. Plates were poured and allowed to set before inoculation with sprinkles of soil.
+5. LB liquid media was inoculated with soil.
+6. Plates and liquid cultures were placed in incubator at 37 degrees celsius for 12 hours.
+7. Strips of thin carbon felt mesh were cut, threaded with wire and wrapped around the ceramic membrane pot. This will be the positive anode.
+8. Thick carbon felt was tightly wrapped inside the ceramic pot and threaded with wire. This will be the negative cathode.
+9. Electrodes were dipped in autoclaved 1% agar to increase microbial attachment.
+10. Electrodes were planted in autoclaved soil. Soil was pressed down to minimize oxygen flow.
+11. Overnight liquid cultures were pipetted into the soil around the electrode.
+12. In one condition, wires were planted directly into autoclaved soil to act as a negative control for voltage readings.
+13. The electrodes were plugged into a Raspberry Pi that runs a python program that reads the voltage every 5 minutes and stores these values locally. Code can be found here: [voltagesToLocalFile.py](https://github.com/ldestouches/Mudtronics/blob/main/voltagesToLocalFile.py)
+14. After 3 days, a second overnight culture was inoculated into the soil.
 
 ## Results
 

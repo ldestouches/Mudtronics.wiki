@@ -3,19 +3,21 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 # Microbial Installation
 
 ### Video of the setup:
+[https://www.youtube.com/watch?v=GtRxBHtJQXw](https://www.youtube.com/watch?v=GtRxBHtJQXw)
 
-[youtube link]
+### Protocol
+
 
 ### Photos
 
-![alt](https://github.com/ldestouches/Mudtronics/blob/main/solid_soil_culture.jpeg)
-![alt](https://github.com/ldestouches/Mudtronics/blob/main/planted_electrodes.jpeg)
-
+<img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/solid_soil_culture.jpeg" height="300">
+<img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/planted_electrodes.jpeg" height="300">
+<img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/lab.jpeg" height="300">
 
 
 ### Results
 
-![alt](https://github.com/ldestouches/Mudtronics/blob/main/soil_plot.png)
+<img src="https://raw.githubusercontent.com/ldestouches/Mudtronics/main/soil_plot.png" width="700">
 
  
 

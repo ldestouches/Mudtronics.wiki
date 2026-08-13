@@ -22,7 +22,7 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 9. Electrodes are dipped in autoclaved 1% agar to increase microbial attachement.
 10. Electrodes are planted in autoclaved soil. Soil is pressed down to minimise oxygen flow.
 11. Overnight liquid cultures are pipetted in the soil around the electrode.
-12. The electrodes are plugged into a Raspberry Pi that runs a python program that reads the voltage every 5 minutes and stores these values locally.
+12. The electrodes are plugged into a Raspberry Pi that runs a python program that reads the voltage every 5 minutes and stores these values locally. Code can be found here: [voltagesToLocalFile.py](https://github.com/ldestouches/Mudtronics/blob/main/voltagesToLocalFile.py)
 13. After 3 days, a second overnight culture is inoculated into the soil.
 
 ## Results

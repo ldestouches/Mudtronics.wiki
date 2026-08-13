@@ -6,7 +6,7 @@ Hi we are Louie and David and welcome to our wiki for the [Mudtronics](https://w
 
 ### Results
 
-![alt](url)
+![alt](https://github.com/ldestouches/Mudtronics/blob/main/soil_plot.png)
 
  
 

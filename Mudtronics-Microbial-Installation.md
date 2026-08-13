@@ -33,7 +33,7 @@ On this page we show how we harnessed the Mi-Hy technology to take voltage readi
 Results show a dip in voltage after inoculation. However, we also notice a dip in the control condition without microbial cultures.
 These results are inconclusive and further work needs to made to optimize microbial culture voltage readings.
 
-A similar experiment conducted in march with carbon felt electrodes but without a ceramic membrane had shown increase in voltages for cultures of _Shewanella oneidensis_ and _Lactoplantibacillus plantarum_ after inoculation:
+A similar experiment conducted in march with carbon felt electrodes but without a ceramic membrane had shown increase in voltages for cultures of _Shewanella oneidensis_ and _Lactoplantibacillus plantarum_ after inoculation. Arrows show inoculation events.
 
 <img src="https://github.com/ldestouches/Mudtronics/blob/main/20260302_MicrobialMelodies.jpeg" width="700">
 

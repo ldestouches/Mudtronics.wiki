@@ -21,5 +21,15 @@ all composed by [DQ // tech sum] a sonic alias that without a doubt appreciates 
 
 ## How now?
 
-From the electrical profiles recorded in the lab ...[Mudtronics-Installation](https://github.com/ldestouches/Mudtronics/wiki/Mudtronics-Microbial-Installation)`
+From the electrical profiles recorded in the lab ...[Mudtronics-Installation](https://github.com/ldestouches/Mudtronics/wiki/Mudtronics-Microbial-Installation)
+
+1. get csv from listening device
+2. plot and arrange the different voltages recorded from the devices
+3. split these into controllers for a 3-channel EQ
+4. assign voltage1, voltage2, voltage3 as low,mid,high ranges akin to a standard piece of equipment used by a human with a adjustment knob
+5. timestretch the recorded time-voltage trace from the mudcells against a loaded .mp3 file (local library support)
+6. adjust the sensitivity sliders for each frequency bandwidth to increase the detail and interaction of the soil voltages... helpful if the min-max is minimal in comparison but reflects a environment-dependent range of the soil system
+7. upload .CSV log from the mudcell library, upload .mp3 from the audio library
+8. Select wet/dry signal to hear the contaminated-original(expected, default version)
+9. admire/be deterred [contaminated-eq-interfered](https://github.com/ldestouches/Mudtronics/blob/main/contaminated-eq-interfered.html)
 <img width="480" height="176" alt="urban-human-atmospheric-baseline" src="https://github.com/user-attachments/assets/f6be8ae8-2084-4bd4-940e-40de0f33220f" />

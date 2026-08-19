@@ -1,5 +1,5 @@
 ## Contexted
- 2025 also introduced hands-on interactions with microbial fuel cells, with mud and anaerobic bacteria articulating in their terms, afforded  through the language of electricity.
+ 2025  introduced hands-on interactions with microbial fuel cells, with mud and anaerobic bacteria articulating in their terms, afforded  through the language of electricity.
 
 And then the keen sense of being able to interpret or respond to the signals of the cells becomes a great imaginary place.
 <img width="4032" height="3024" alt="environmental-traces-markings-signals" src="https://github.com/user-attachments/assets/7cb6b4be-b341-43bf-91d5-b907210bbc07" />

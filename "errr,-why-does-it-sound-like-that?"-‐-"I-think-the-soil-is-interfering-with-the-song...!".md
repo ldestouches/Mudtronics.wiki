@@ -1,4 +1,6 @@
 ## Contexted
+*scroll DOWN, if your fingers are itchy...
+
  2025  introduced hands-on interactions with microbial fuel cells, with mud and anaerobic bacteria articulating in their terms, afforded  through the language of electricity.
 
 And then the keen sense of being able to interpret or respond to the signals of the cells becomes a great imaginary place.
@@ -33,3 +35,10 @@ From the electrical profiles recorded in the lab ...[Mudtronics-Installation](ht
 8. Select wet/dry signal to hear the contaminated-original(expected, default version)
 9. admire/be deterred [contaminated-eq-interfered](https://github.com/ldestouches/Mudtronics/blob/main/contaminated-eq-interfered.html)
 <img width="480" height="176" alt="urban-human-atmospheric-baseline" src="https://github.com/user-attachments/assets/f6be8ae8-2084-4bd4-940e-40de0f33220f" />
+
+## Strictly requirements (to get experienced)
+1) open this https://github.com/ldestouches/Mudtronics/blob/main/Mudtronics2026-contaminated-interference-EQ.mp4
+2) download this and drop it into the app https://github.com/ldestouches/Mudtronics/blob/main/shewa_plantarum_parsed.csv
+3) have an mp3 file and drop it into the app 
+4) release or wrangle
+
